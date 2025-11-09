@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            border:2px solid  black;
+            background: 1px solid blue;
+            display: flex;
+            width:47%;
+            padding: 2px;
+            margin:10px;
+        }
+
+        #boxleft{
+            border:2px solid rebeccapurple(238, 0, 255);
+            background: aquamarine;
+            display: flex;
+            width:450px;
+            padding: 2px;
+            margin:3px;
+            display: flex;
+            flex-direction: column;
+        }
+        #boxright{
+                       border:1px solid brown;
+            background: yellowgreen;
+            display: flex;
+            width:190px;
+            padding: 2px;
+            margin:3px;
+        }
+        img{
+            width: 180px;
+            padding : 2px;
+            margin:1;
+
+        }
+        p{
+            border:1px solid violet;
+            margin:1px;
+            padding:1px;
+
+        }
+        @media(max-width:640px){
+            .container{
+                flex-direction:column;
+            }
+        }
+    </style>
+</head>
+<body>
+   <div class =  "container">
+    <div id = "boxleft"> 
+        <p>Text1</p>
+        <p>Text2</p>
+    </div>
+     <div id = "boxright">
+      <img src = "closeup-scarlet-macaw-from-side-view-scarlet-macaw-closeup-head.jpg"
+ alt="Macaw">
+
+     </div>
+   </div> 
+</body>
+</html>
